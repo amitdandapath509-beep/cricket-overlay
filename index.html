@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Cricket Live Overlay</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="overlay">
+  <div class="header">
+    <span>LIVE MATCH</span><span class="live">LIVE</span>
+  </div>
+  <div class="scoreCard animate">
+    <div id="score">Loading...</div>
+    <div id="overs">Overs: --</div>
+  </div>
+  <div class="players">
+    <div><h4>Batsman</h4><p id="batsman">--</p></div>
+    <div><h4>Bowler</h4><p id="bowler">--</p></div>
+  </div>
+  <div class="analysis">
+    <h4>Analysis</h4>
+    <p id="analysisText">Waiting...</p>
+  </div>
+  <div class="ticker">
+    <marquee id="commentary">Fetching live score...</marquee>
+  </div>
+  <div class="footer">Stats only • No video</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
